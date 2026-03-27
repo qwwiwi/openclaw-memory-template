@@ -1,0 +1,10 @@
+// Привязки агентов к каналам и моделям
+{
+  bindings: [
+    { agent: "jarvis",  channel: "telegram", model: "claude-opus",  priority: 1 },
+    { agent: "friday",  channel: null,        model: "claude-opus",  priority: 2 },
+    { agent: "karen",   channel: null,        model: "claude-opus",  priority: 3 },
+    { agent: "edith",   channel: null,        model: "claude-opus",  priority: 4 },
+    { agent: "homer",   channel: null,        model: "claude-opus",  priority: 5 }
+  ]
+}
