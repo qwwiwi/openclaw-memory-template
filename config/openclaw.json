@@ -1,0 +1,6 @@
+{
+  "version": "1.0",
+  "name": "openclaw-lab",
+  "description": "Рабочее пространство команды AI-агентов",
+  "workspace": "~/.openclaw-lab"
+}

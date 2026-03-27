@@ -1,0 +1,19 @@
+# Секреты
+secrets/
+*.env
+*.key
+*.pem
+
+# Системные
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Логи
+*.log
+nohup.out
+
+# QMD индексы (генерируются автоматически)
+qmd/index/
+qmd/*.db

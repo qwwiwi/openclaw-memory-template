@@ -1,0 +1,10 @@
+// Список агентов и их workspace
+{
+  agents: [
+    { id: "jarvis",  name: "Jarvis",  role: "coordinator", workspace: "workspaces/jarvis" },
+    { id: "friday",  name: "Friday",  role: "developer",   workspace: "workspaces/friday" },
+    { id: "karen",   name: "Karen",   role: "content",     workspace: "workspaces/karen" },
+    { id: "edith",   name: "Edith",   role: "devops",      workspace: "workspaces/edith" },
+    { id: "homer",   name: "Homer",   role: "coder",       workspace: "workspaces/homer" }
+  ]
+}

@@ -1,0 +1,14 @@
+// Настройки памяти и QMD
+{
+  backend: "qmd",        // "file" для простого режима, "qmd" для векторного поиска
+  qmd: {
+    searchMode: "query",  // "search" (BM25), "vsearch" (векторы), "query" (гибрид)
+    update: {
+      interval: "5m",       // как часто обновлять индекс
+      embedInterval: "30m"  // как часто обновлять эмбеддинги
+    },
+    limits: {
+      maxResults: 6          // максимум результатов поиска
+    }
+  }
+}
